@@ -1,0 +1,33 @@
+`make menuconfig`
+
+
+- FileSystem images > exact size  
+128M -> 512M
+- Target Packages > TextEditors and viewers > vim
+- Target Packages > TextEditors and viewers > less
+- Target Packages > Shell and utilities > bash
+- Target Packages > Shell and utilities > sudo
+- Target Packages > Shell and utilities > which
+- Target Packages > Networking applications > openssh
+- Target Packages > Networking applications > wget
+- Target Packages > Graphic libraries and applications > mesa3d > Gallium vc4 driver
+- Target Packages > Graphic libraries and applications > X.org X Window System > X11R7 Servers > xorg-server
+- Target Packages > Graphic libraries and applications > X.org X Window System > X11R7 Libraries > libXaw
+- Target Packages > Graphic libraries and applications > X.org X Window System > X11R7 Applications > xinit
+- Target Packages > Graphic libraries and applications > X.org X Window System > X11R7 Applications > xinput
+- Target Packages > Graphic libraries and applications > X.org X Window System > X11R7 Applications > xhost
+- Target Packages > Graphic libraries and applications > X.org X Window System > X11R7 Applications > xkill
+- Target Packages > Graphic libraries and applications > X.org X Window System > X11R7 Applications > xcalc(テスト用)
+- Target Packages > Graphic libraries and applications > X.org X Window System > X11R7 Drivers > xf86-input-mouse
+- Target Packages > Graphic libraries and applications > openbox
+- Target Packages > Graphic libraries and applications > xterm
+- Target Packages > Development tools > binutils > binutils binaries
+- Target Packages > Development tools > gawk
+- Target Packages > Development tools > git
+- Target Packages > Development tools > grep
+- Target Packages > Development tools > make
+- Target Packages > Development tools > patch
+- Target Packages > Development tools > pkgconf
+- Target Packages > Development tools > sed
+
+
