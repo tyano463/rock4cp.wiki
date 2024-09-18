@@ -18,7 +18,10 @@
 - Target Packages > Graphic libraries and applications > X.org X Window System > X11R7 Applications > xhost
 - Target Packages > Graphic libraries and applications > X.org X Window System > X11R7 Applications > xkill
 - Target Packages > Graphic libraries and applications > X.org X Window System > X11R7 Applications > xcalc(テスト用)
+- Target Packages > Graphic libraries and applications > X.org X Window System > X11R7 Drivers > xf86-input-fbdev
 - Target Packages > Graphic libraries and applications > X.org X Window System > X11R7 Drivers > xf86-input-mouse
+- Target Packages > Graphic libraries and applications > X.org X Window System > X11R7 Drivers > xf86-input-vesa
+- Target Packages > Graphic libraries and applications > mupdf
 - Target Packages > Graphic libraries and applications > openbox
 - Target Packages > Graphic libraries and applications > xterm
 - Target Packages > Development tools > binutils > binutils binaries
@@ -29,5 +32,10 @@
 - Target Packages > Development tools > patch
 - Target Packages > Development tools > pkgconf
 - Target Packages > Development tools > sed
-
-
+- System configuration > Path to the users table  
+board/[board name]/[user table file]  
+sample is berow  
+```
+tyano -1 tyano -1 =password /home/tyano /bin/bash - 
+```
+- xxx
