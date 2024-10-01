@@ -66,7 +66,9 @@ gnuに接続出来ない場合に修正する箇所
  288     default "http://ftpmirror.gnu.org"
 ```
 例えば以下のようにする。
+```
 default "https://ftp.jaist.ac.jp/pub/GNU"
+```
 
 2. package
 
