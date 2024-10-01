@@ -73,3 +73,11 @@ default "https://ftp.jaist.ac.jp/pub/GNU"
 以下の2箇所で繋がらなくなるため、
 - download.savannah.gnu.org
 - download.savannah.nongnu.org
+
+置換する
+```
+find . -type f -name "*.mk" -exec sed -i.bak 's|http://download.savannah.nongnu.org/releases|https://sources.buildroot.net|g; s|https://download.savannah.nongnu.org/releases|https://sources.buildroot.net|g' {} +
+
+find . -type f -name "*.mk" -exec sed -i.bak 's|http://download.savannah.gnu.org/releases|https://sources.buildroot.net|g; s|https://download.savannah.gnu.org/releases|https://sources.buildroot.net|g' {} +
+```
+
