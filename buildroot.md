@@ -52,3 +52,8 @@ DTB_OUT_FILE=rk3399-rock-4c-plus.dtb; \
  -I ${LINUX_SRC}/scripts/dtc/include-prefixes ${DTS_SRC_FILE} \
  | dtc -I dts -O dtb -i ${DTS_SRC_FILE} -o ${DTB_OUT_FILE}
 ```
+
+逆変換
+```
+dtc -o rk3399-rock-4c-plus.dts rk3399-rock-4c-plus.dtb
+```
