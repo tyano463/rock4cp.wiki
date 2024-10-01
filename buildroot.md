@@ -41,11 +41,11 @@ tyano -1 tyano -1 =password /home/tyano /bin/bash -
 - xxx
 
 # build device tree
-
+手動コンパイル
 ```
 LINUX_SRC=/path/to/buildroot/output/build/linux-custom; \
-DTS_SRC_FILE=${LINUX_SRC}/arch/arm64/boot/dts/broadcom/bcm2711-rpi-4-b.dts; \
-DTB_OUT_FILE=bcm2711-rpi-4-b.dtb; \
+DTS_SRC_FILE=${LINUX_SRC}/arch/arm64/boot/dts/rockchip/rk3399-rock-4c-plus.dts; \
+DTB_OUT_FILE=rk3399-rock-4c-plus.dtb; \
  gcc -E -P -x assembler-with-cpp \
  -I ${LINUX_SRC}/arch/arm/boot/dts \
  -I ${LINUX_SRC}/include \
