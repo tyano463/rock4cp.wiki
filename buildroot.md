@@ -70,3 +70,6 @@ default "https://ftp.jaist.ac.jp/pub/GNU"
 
 2. package
 
+以下の2箇所で繋がらなくなるため、
+- download.savannah.gnu.org
+- download.savannah.nongnu.org
