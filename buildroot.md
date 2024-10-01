@@ -39,3 +39,16 @@ sample is berow
 tyano -1 tyano -1 =password /home/tyano /bin/bash - 
 ```
 - xxx
+
+# build device tree
+
+```
+LINUX_SRC=/path/to/buildroot/output/build/linux-custom; \
+DTS_SRC_FILE=${LINUX_SRC}/arch/arm64/boot/dts/broadcom/bcm2711-rpi-4-b.dts; \
+DTB_OUT_FILE=bcm2711-rpi-4-b.dtb; \
+ gcc -E -P -x assembler-with-cpp \
+ -I ${LINUX_SRC}/arch/arm/boot/dts \
+ -I ${LINUX_SRC}/include \
+ -I ${LINUX_SRC}/scripts/dtc/include-prefixes ${DTS_SRC_FILE} \
+ | dtc -I dts -O dtb -i ${DTS_SRC_FILE} -o ${DTB_OUT_FILE}
+```
