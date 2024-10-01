@@ -57,3 +57,16 @@ DTB_OUT_FILE=rk3399-rock-4c-plus.dtb; \
 ```
 dtc -o rk3399-rock-4c-plus.dts rk3399-rock-4c-plus.dtb
 ```
+
+# GNU除外
+gnuに接続出来ない場合に修正する箇所
+
+1. Config.in
+```
+ 288     default "http://ftpmirror.gnu.org"
+```
+例えば以下のようにする。
+default "https://ftp.jaist.ac.jp/pub/GNU"
+
+2. package
+
