@@ -6,4 +6,5 @@
 | TF-CKT01-009D | SD card slot | - | 1 | |
 | AP6255 | Wifi/BT | SDIO/UART |1 | [datasheet](https://dl.vamrs.com/products/rock960/docs/hw/datasheets/AP6255%20datasheet_V1.2_06202016.pdf) | 
 | USB_TYPEC_115H0 | USB-C connector | | 1 | |
-| | lpddr4 | | 2 | |
+| k4f8e3s4hd-mgcl | lpddr4 | 32bit  | 2 | |
+|CRY4_3R20X2R50X0R80 | OSC | 24MHz | 1 | |
