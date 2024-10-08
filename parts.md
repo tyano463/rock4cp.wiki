@@ -8,3 +8,4 @@
 | USB_TYPEC_115H0 | USB-C connector | | 1 | |
 | k4f8e3s4hd-mgcl | lpddr4 | 32bit  | 2 | |
 |CRY4_3R20X2R50X0R80 | OSC | 24MHz | 1 | |
+| PT5108E23E-18 | Voltage Regulator |  | 1 | |
