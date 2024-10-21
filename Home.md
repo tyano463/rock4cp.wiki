@@ -2,3 +2,4 @@
 - [[material]]
 - [[msi2edp]]
 - [[parts]]
+- [[qemu-x86_64]]
